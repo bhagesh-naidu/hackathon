@@ -1,0 +1,60 @@
+{
+  "name": "TopicProgress",
+  "type": "object",
+  "properties": {
+    "topic_id": {
+      "type": "string",
+      "description": "Reference to Topic"
+    },
+    "topic_name": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "locked",
+        "in_progress",
+        "learning",
+        "practicing",
+        "completed"
+      ],
+      "default": "locked"
+    },
+    "learning_completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "practice_completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "quiz_passed": {
+      "type": "boolean",
+      "default": false
+    },
+    "best_quiz_score": {
+      "type": "number",
+      "default": 0
+    },
+    "time_spent_hours": {
+      "type": "number",
+      "default": 0
+    },
+    "last_studied": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revision_due": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "topic_id",
+    "topic_name",
+    "subject"
+  ]
+}

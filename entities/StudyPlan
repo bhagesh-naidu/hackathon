@@ -1,0 +1,64 @@
+{
+  "name": "StudyPlan",
+  "type": "object",
+  "properties": {
+    "exam_type": {
+      "type": "string",
+      "enum": [
+        "jee_main",
+        "jee_advanced",
+        "srmjeee",
+        "amrita"
+      ],
+      "description": "Type of competitive exam"
+    },
+    "exam_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Target exam date"
+    },
+    "daily_hours": {
+      "type": "number",
+      "description": "Hours available for study per day"
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Selected subjects"
+    },
+    "weak_subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Self-identified weak subjects"
+    },
+    "current_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "longest_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "total_study_hours": {
+      "type": "number",
+      "default": 0
+    },
+    "last_study_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "onboarding_complete": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "exam_type",
+    "exam_date",
+    "daily_hours"
+  ]
+}

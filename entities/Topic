@@ -1,0 +1,56 @@
+{
+  "name": "Topic",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string",
+      "enum": [
+        "physics",
+        "chemistry",
+        "mathematics"
+      ]
+    },
+    "chapter": {
+      "type": "string"
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": [
+        "easy",
+        "medium",
+        "hard"
+      ]
+    },
+    "priority": {
+      "type": "number",
+      "description": "1-3 priority score"
+    },
+    "estimated_hours": {
+      "type": "number"
+    },
+    "exam_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Which exams this topic applies to"
+    },
+    "pyq_frequency": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "description": "How often this appears in past papers"
+    }
+  },
+  "required": [
+    "name",
+    "subject",
+    "difficulty"
+  ]
+}

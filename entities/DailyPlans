@@ -1,0 +1,74 @@
+{
+  "name": "DailyPlan",
+  "type": "object",
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "topic_id": {
+            "type": "string"
+          },
+          "topic_name": {
+            "type": "string"
+          },
+          "subject": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "duration_minutes": {
+            "type": "number"
+          },
+          "time_slot": {
+            "type": "string"
+          },
+          "completed": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "total_planned_hours": {
+      "type": "number"
+    },
+    "completed_hours": {
+      "type": "number",
+      "default": 0
+    },
+    "is_completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "daily_challenge": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "target": {
+          "type": "number"
+        },
+        "progress": {
+          "type": "number"
+        },
+        "completed": {
+          "type": "boolean"
+        }
+      }
+    }
+  },
+  "required": [
+    "date",
+    "tasks"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Streak",
+  "type": "object",
+  "properties": {
+    "study_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "quiz_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "challenge_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "formula_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "longest_study_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "longest_quiz_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "last_study_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_quiz_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "last_challenge_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "streak_frozen": {
+      "type": "boolean",
+      "default": false
+    },
+    "freeze_expires": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": []
+} 
